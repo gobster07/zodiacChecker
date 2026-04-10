@@ -29,9 +29,11 @@ public class zodiacAnalizer
             System.out.println("Parabens!!!");
         } else if(day < 8 && month == 4 || month < 4){
             System.out.println("Se passaram " + totalD + "dias do seu aniversario");
+        } else {
+            System.out.println("Faltam " + totalD + "dias para seu aniversario");
         }
 
-        System.out.println("Se passaram " + totalD + "dias do seu aniversario");
+        
     }
 
     public static boolean birthdayCheck(int d,int m){
